@@ -1,0 +1,14 @@
+# Ambientes virtuais e Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dados brutos e credenciais (nunca versionar)
+data/raw/
+*.csv
+*.xlsx
+!data/sample/*.csv
+.env
